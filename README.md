@@ -8,13 +8,13 @@ CYBERCLOUD is a personal cloud storage application designed to transform your Wi
 
 Using your own HDDs and SSDs, CYBERCLOUD provides a cloud-like experience for uploading, downloading, organizing, browsing, and managing your personal files — all through one integrated application.
 
-## Latest Release — v0.4.4
+## Latest Release — v0.4.1
 
-**CYBERCLOUD Solutions v0.4.4**
+**CYBERCLOUD Solutions v0.4.1**
 
 This release introduces an improved upload experience, including complete folder uploads and recursive directory management.
 
-### What's New in v0.4.4
+### What's New in v0.4.1
 
 - Unified Upload button.
 - Upload individual files or multiple files.
